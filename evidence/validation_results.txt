@@ -1,0 +1,5 @@
+raw rows: 3721
+clean rows: 3717
+rows removed: 4
+duplicate ids left: 0
+invalid rows left: 0
